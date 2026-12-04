@@ -1,16 +1,16 @@
 Package: niubash
-Version: 1.5.2
+Version: 1.5.3
 Architecture: arm64
 Depends: libc6 (>= 2.35)
 Maintainer: unixwin team <arookieofc@gmail.com>
 Homepage: https://github.com/unixwin/niubash
 Priority: optional
 Section: utils
-Filename: pool/main/n/niubash/niubash_1.5.2_arm64.deb
-Size: 5561586
-SHA256: 0d94da2bdeb7ddc21ae109e724320a83966972613e9f24cbf2b3474748dd118b
-SHA1: ec3277f120639b54990dccfa08781028bc66ccf1
-MD5sum: 2c8ca3c2014ec1089aa05dd597e1b2d0
+Filename: pool/main/n/niubash/niubash_1.5.3_arm64.deb
+Size: 5606920
+SHA256: a5194497aaa9379937bf8a5f3717344bf4c24d3fc22b00e971fa2078972f9b45
+SHA1: 2dd788cedfc8ab7e915d3f027124f5a0ae623d16
+MD5sum: f139f54d8c8269621126bc9c48e07440
 Description: AI-native bash-compatible shell (niu)
  Niubash is a native shell that runs Bash-compatible commands without
  WSL or a virtual machine. It embeds the rubash language engine (GNU

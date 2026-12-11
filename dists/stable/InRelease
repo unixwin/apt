@@ -5,42 +5,42 @@ Origin: unixwin
 Label: niubash
 Suite: stable
 Codename: stable
-Date: Wed, 09 Dec 2026 11:18:41 UTC
+Date: Fri, 11 Dec 2026 15:04:07 UTC
 Architectures: amd64 arm64
 Components: main
 Description: niubash — AI-native bash-compatible shell
 MD5Sum:
- ec7d0f9a680ab5fd487fc431e29cad0a 854 main/binary-amd64/Packages
- 72cc2e219409e2733368d833fc17e140 574 main/binary-amd64/Packages.gz
+ f7744bf93a1d9bde64be7cfe6c7518f8 854 main/binary-amd64/Packages
+ fbc8802ac85efc929cd2a14a33523d13 571 main/binary-amd64/Packages.gz
  c7df4a21d482a2fdcc7db0a754134355 140 main/binary-amd64/Release
- 69df1f64e180c7e5d731277984abcf45 854 main/binary-arm64/Packages
- a70fabe72557c2d19d97c4dd2704aa63 573 main/binary-arm64/Packages.gz
+ 33539c08c3b1d378cf35b3bae9706634 854 main/binary-arm64/Packages
+ 9aa089d7326b9bd41a50bc3093875795 577 main/binary-arm64/Packages.gz
  cc3c5dead3213c7c61561146748e4424 140 main/binary-arm64/Release
 SHA1:
- 12c8973aab4431a763d0fc1c42d52244939766f9 854 main/binary-amd64/Packages
- 69afeab67af84f1fdfd108c6535e88434593c460 574 main/binary-amd64/Packages.gz
+ efc1e4a257d5e337cbcee4b6700175a779ffc559 854 main/binary-amd64/Packages
+ f565d3fd3d3b51be941621bfcd39052168f6a098 571 main/binary-amd64/Packages.gz
  031a44ea88206687198f2105b5b39612ac95d747 140 main/binary-amd64/Release
- 52a24028d4be0083dbd3c0e122ed2c747ce99120 854 main/binary-arm64/Packages
- f4d2f4a524c76e1c618e7602c20830f1e8f59486 573 main/binary-arm64/Packages.gz
+ 9a59683f4f063f6d7316cba47e6596885818ebec 854 main/binary-arm64/Packages
+ ce1ee8e804a3cfcf43453f3ddb71355ee522154a 577 main/binary-arm64/Packages.gz
  6065324de9110bfd1fdcc406542b08c58c91de7f 140 main/binary-arm64/Release
 SHA256:
- b29897f6d155183abae74eda85a63d72dd9b167d06faa80e052f3b97bf23550c 854 main/binary-amd64/Packages
- c08fa451215805ced88e305637602058bb9e8ffde1c23a9a27d259b63a0f9d79 574 main/binary-amd64/Packages.gz
+ 6fcd9c3656b74b62326093154f0280eb6dee1f78da187f865651365177a36f30 854 main/binary-amd64/Packages
+ 27668e41905f4b3fcad00f7bee320c6ce47b77aac2a6b96ae0f2318f20722602 571 main/binary-amd64/Packages.gz
  edb0ca446045693cac7a14fa0b64863583d1b5803972532fecd5a870ff327105 140 main/binary-amd64/Release
- c11d11c7d295d6aed85e3468cd878d7b956d0a72dc4e63a81b45854603bd5c24 854 main/binary-arm64/Packages
- 76c2e59f5d8f86f71935fff242ddb2489b51f332a47bd7405d9a321b80bfa7a5 573 main/binary-arm64/Packages.gz
+ d54448c4f3924a209419952bd7697e0be100f9afd5a3fbb8ed3754d488cfe284 854 main/binary-arm64/Packages
+ 73aaf2544035afb93c017a4bd2ca6d3bd74037060174b53f743b4077ebea1016 577 main/binary-arm64/Packages.gz
  92684dfd75baef62d3282eaf1236de93a3be4829999051bcc0d4af1667a0aafe 140 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEExFfgWgo5Lyd87y84NauCB0EtUxUFAmsZOREACgkQNauCB0Et
-UxWU5wv/Y81NOJtCAjxf/L6sXfDZUIvc8YZreeUI9lXedtEp8h1N0rZcNseN8hKW
-B6Jz29FkuPBz2cZvAJyFsT/3OUWx/+5P+eGWzj5X0frgI4Qocg03S/GYzUlfk0Pn
-hhVWqoFDMRRY7iamCejOvkVjFGop2eeAc45uys5kSiTdiV4qZMlOQYs2K4zHrkhx
-yAaZq7WpcPfJpCiy20hUc2CzGejq1Ux7TigS9jzGCmRkykvxjnFR3SU6zUNkFXIb
-thsjm6pYRt7nUPwtED3QF5Jpiy2fQ2p875worqG9RR0yB47vpgD6ly7G00Jz2mDR
-V/JF8bYUdiW/Gfohh7Kp9/iAx82eGBlA5lZLytM2DjDRMLWxpkgYtrwT6sJJMkaQ
-NliHD+PFTHJLCooRnt1PeWsEoVZO6KhQEoepVPEPwkDNhtypjJg8ef/fGiij928q
-Esc3zZYPCkPqrL2ACq+S3NsgbxNOHXAuJCSncRirTHBVFTuTH0j1Y1qQcbr63tWd
-aubREdiX
-=tF+e
+iQGzBAEBCgAdFiEExFfgWgo5Lyd87y84NauCB0EtUxUFAmscEOcACgkQNauCB0Et
+UxWY/wv8CJz1KyM4S6wyL0Wbhj1/Wjvujy5nS1zaKvHxfPBYR66s/zqvno9C1b5F
+Vc9Z/DKo5K7uvbBv9pXb9VmZwfbtEE3kLjf3zJu4NGsnnoWSKTLVoQOqZD6UHxAc
+yj7Pq+A2/vUJcsPNeJZm8zAG67Kwf/sCFNMJtZYB71qzOkrKr/yheLPdnPJg5B9i
+PeTPybF2fg7z+6SfwXkwX/l+5K/ePJhuhC7gYgWnQF4TJJKqOKXVu1S18jt4XI0H
+8bR2qK/MeKvOsbGNLLbHu8tUDKkjYve5QariWnKYszHdLc0fNVvKlR3cEs34P5dE
+QMtXE4sHBlhzWGgtpx4JvHyJo7/DuVbtxP2tXFfSyNsC9TK81f6BswFSQpGwuhtS
+tY7BUav7/6Htut4e6FNkUm1MJ1nNYDkHsE2dud7AiKJ8TcJS7V8eOybHCwdfv70r
+/szmsoXdkvuKRX5h9oXZUlWqs0/UK1hJFxajTgeSPV1POussg0ksVgpkIhcOjrvx
+aiHsP9iB
+=y/NV
 -----END PGP SIGNATURE-----
